@@ -11,7 +11,7 @@ ARG BUILD_ARCH=amd64
 # release). The floating 22 tag would also work today but can silently change.
 # Full bookworm image (not -slim): the slim variant has no curl/git, which this
 # stage needs.
-FROM node:22.23.5-bookworm AS ttyd-client
+FROM node:22.24.0-bookworm AS ttyd-client
 ARG TTYD_CLIENT_COMMIT=2922cb89f518bae4d0fcf4d757a7419638fc71fc
 RUN curl -fsSL --retry 5 --retry-delay 2 --retry-all-errors \
         "https://github.com/tsl0922/ttyd/archive/${TTYD_CLIENT_COMMIT}.tar.gz" \
